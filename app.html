@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>TIES QLUB — your club</title>
+<meta name="claude:search" content="TIES QLUB member app, a learning dashboard with courses, learning paths, study plans, notes, practice quizzes, certificates, webinars and events. Clean white layout with editorial serif headings; each page has its own bright colour panel and a looping flat illustration. Pip the squirrel sits on the tabs and icons. Sample data, saved in the browser.">
+<meta name="description" content="Your TIES QLUB space: courses, learning paths, study plans, webinars, events and a little fun.">
+<meta name="theme-color" content="#fcfcfb">
+<link rel="icon" href="img/squirrel/happy.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400..700&family=Newsreader:ital,opsz,wght@0,6..72,400..600;1,6..72,400..600&display=swap">
+<link rel="stylesheet" href="css/base.css?v=11">
+<link rel="stylesheet" href="css/app.css?v=11">
+</head>
+<body class="app">
+<div class="shell" id="shell">
+  <aside class="side" id="side" aria-label="Main menu">
+    <a class="logo" href="index.html" aria-label="TIES QLUB home"><span class="dot">.ties</span><b>Qlub</b></a>
+    <nav id="nav" class="nv-list"></nav>
+    <a class="me" href="#profile" id="meCard">
+      <span class="av" id="meAv">AS</span>
+      <span><b id="meName">Anaya Sharma</b><small>Settings &amp; profile</small></span>
+    </a>
+  </aside>
+  <div class="scrim" id="scrim"></div>
+
+  <div class="main">
+    <header class="top">
+      <button class="ib menu" id="menuBtn" aria-label="Open menu"><svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+      <label class="search"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="M20 20l-4-4"/></svg>
+        <input id="q" type="search" placeholder="Search courses, webinars, notes…" autocomplete="off"></label>
+      <div class="top-r">
+        <span class="streak" title="Study streak" data-perch="0.5,0" data-perch-name="streak"><svg viewBox="0 0 24 24"><path d="M12 3c1 3 5 5 5 10a5 5 0 0 1-10 0c0-2 1-3.5 2-4.5 0 2 1 3 2 3 0-3-1-5 1-8.5z"/></svg><b id="streakN">11</b></span>
+        <button class="ib" id="bellBtn" aria-label="Notifications"><svg viewBox="0 0 24 24"><path d="M6 16V11a6 6 0 0 1 12 0v5l1.5 2h-15z"/><path d="M10 20a2 2 0 0 0 4 0"/></svg><i class="dotn"></i></button>
+        <a class="av sm" href="#profile" id="topAv" aria-label="Profile">AS</a>
+      </div>
+    </header>
+    <main id="view" tabindex="-1"></main>
+  </div>
+</div>
+
+<nav class="tabbar" id="tabbar" aria-label="Quick menu"></nav>
+<div class="app-toast" id="appToast" role="status"></div>
+<div class="modal-bg" id="modalBg" hidden><div class="modal card" role="dialog" aria-modal="true" id="modal"></div></div>
+
+<script src="js/loops.js?v=1" defer></script>
+<script src="js/squirrel.js?v=11" defer></script>
+<script src="js/app.js?v=8" defer></script>
+</body>
+</html>
