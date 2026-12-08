@@ -4,14 +4,14 @@
   const IMG = 'img';
   // looping art (rendered with HyperFrames) and the colour each page wears
   const ART = {
-    banner: { k: 'hero',   c: 'var(--tang)',    t: 'var(--ink)',   e: 'var(--white)', y: '45%' },
-    course: { k: 'course', c: 'var(--cobalt)',  t: 'var(--cream)', e: 'var(--gold)',  y: '40%' },
-    web:    { k: 'web',    c: 'var(--magenta)', t: 'var(--cream)', e: 'var(--gold)',  y: '55%' },
-    event:  { k: 'event',  c: 'var(--mustard)', t: 'var(--ink)',   e: 'var(--violet)', y: '42%' },
-    fun:    { k: 'fun',    c: 'var(--emerald)', t: 'var(--ink)',   e: 'var(--white)', y: '55%' },
-    growth: { k: 'grow',   c: 'var(--teal)',    t: 'var(--ink)',   e: 'var(--violet)', y: '55%' },
-    cert:   { k: 'cert',   c: '#c42a29',        t: 'var(--cream)', e: 'var(--gold)',  y: '42%' },
-    door:   { k: 'notes',  c: 'var(--violet)',  t: 'var(--cream)', e: 'var(--gold)',  y: '58%' }
+    banner: { k: 'hero',   c: 'var(--tang)',    t: 'var(--dark)',   e: 'var(--white)', y: '45%' },
+    course: { k: 'course', c: 'var(--cobalt)',  t: 'var(--light)', e: 'var(--gold)',  y: '40%' },
+    web:    { k: 'web',    c: 'var(--magenta)', t: 'var(--light)', e: 'var(--gold)',  y: '55%' },
+    event:  { k: 'event',  c: 'var(--mustard)', t: 'var(--dark)',   e: 'var(--violet)', y: '42%' },
+    fun:    { k: 'fun',    c: 'var(--emerald)', t: 'var(--dark)',   e: 'var(--white)', y: '55%' },
+    growth: { k: 'grow',   c: 'var(--teal)',    t: 'var(--dark)',   e: 'var(--violet)', y: '55%' },
+    cert:   { k: 'cert',   c: '#c42a29',        t: 'var(--light)', e: 'var(--gold)',  y: '42%' },
+    door:   { k: 'notes',  c: 'var(--violet)',  t: 'var(--light)', e: 'var(--gold)',  y: '58%' }
   };
   const art = k => ART[k] || ART.banner;
   const NAV_ART = { courses: 'course', paths: 'growth', plans: 'door', wishlist: 'fun', assignments: 'course', tests: 'web', notes: 'door', certificates: 'cert', webinars: 'web', events: 'event', fun: 'fun' };

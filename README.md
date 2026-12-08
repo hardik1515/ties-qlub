@@ -74,3 +74,11 @@ Script API: `window.Pip.celebrate(el)`, `love()`, `say(text)`, `flyTo(target)`, 
 ## Fonts
 
 Headings use Newsreader, an editorial serif, at medium weight; body text uses Inter. Both load from Google Fonts, so there are no font files to install. The look is deliberately quiet: white page, hairline edges, no outlines or offset shadows, and rounded colour panels that carry the art.
+
+## Day and night
+
+Both pages have a sun/moon button in the top bar that switches between day and night. The choice is saved in the browser (`localStorage` key `qlub-theme`); with no saved choice the site follows the device's light or dark setting.
+
+- `js/theme.js` loads in `<head>` so the right mode is set before the page paints, and puts `data-night` on `<html>` when night is on.
+- `css/base.css` holds the surface tokens (`--surface`, `--chipbg`, `--hoverbg`, `--side`, `--navbg`, `--btn`, …) and `css/night.css` swaps them for dark values.
+- The bright colour panels (orange, mustard, teal and so on) stay the same at night, so their text and chips keep their day colours.

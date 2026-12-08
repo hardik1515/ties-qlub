@@ -3,14 +3,14 @@
 
 .band{position:relative;overflow:hidden;margin:0 12px;border-radius:28px;padding:clamp(72px,9vw,120px) 0;color:var(--fg);background:var(--bg)}
 .band+.band{margin-top:12px}
-.c-tang{--bg:var(--tang);--fg:var(--ink);--fg2:var(--ink)}
+.c-tang{--bg:var(--tang);--fg:var(--dark);--fg2:var(--dark)}
 .c-cream{--bg:var(--paper);--fg:var(--ink);--fg2:var(--ink2)}
 .c-white{--bg:var(--white);--fg:var(--ink);--fg2:var(--ink2)}
 .c-navy{--bg:var(--navy);--fg:#fbf8f2;--fg2:rgba(251,248,242,.8)}
-.c-teal{--bg:var(--teal);--fg:var(--ink);--fg2:var(--ink)}
+.c-teal{--bg:var(--teal);--fg:var(--dark);--fg2:var(--dark)}
 .c-red{--bg:#c42a29;--fg:#fbf8f2;--fg2:rgba(251,248,242,.88)}
 .c-violet{--bg:var(--violet);--fg:#fbf8f2;--fg2:rgba(251,248,242,.85)}
-.c-mustard{--bg:var(--mustard);--fg:var(--ink);--fg2:var(--ink2)}
+.c-mustard{--bg:var(--mustard);--fg:var(--dark);--fg2:#3d3e44}
 .band .eyebrow{color:var(--fg2);opacity:1}
 .band h1,.band h2{margin:12px 0 18px;font-family:var(--serif);font-weight:500;line-height:1.08;letter-spacing:-.02em;color:var(--fg);text-wrap:balance}
 .band h1 em,.band h2 em{font-style:italic;font-weight:500;color:inherit}
@@ -37,7 +37,7 @@
 
 /* ---------- what ---------- */
 .tiles{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
-.tile{position:relative;padding:26px 24px 28px;border-radius:20px;background:#fff;color:var(--ink);transition:transform .3s cubic-bezier(.2,.8,.2,1),box-shadow .3s}
+.tile{position:relative;padding:26px 24px 28px;border-radius:20px;background:var(--surface);color:var(--ink);transition:transform .3s cubic-bezier(.2,.8,.2,1),box-shadow .3s}
 .tile:hover{transform:translateY(-3px);box-shadow:0 14px 30px -18px rgba(28,29,34,.35)}
 .tile .ic{display:grid;place-items:center;width:46px;height:46px;border-radius:14px;background:var(--c);color:var(--t);margin-bottom:28px}
 .tile .ic svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
@@ -57,7 +57,7 @@
 .room figure video{width:100%;height:100%;object-fit:cover;transition:transform .8s cubic-bezier(.2,.8,.2,1)}
 .room:hover figure video{transform:scale(1.03)}
 .room .txt{padding:18px 20px 22px;display:flex;flex-direction:column;gap:6px;flex:1}
-.room .tag{align-self:flex-start;font-size:12.5px;font-weight:500;padding:4px 10px;border-radius:999px;background:rgba(255,255,255,.88);color:var(--ink)}
+.room .tag{align-self:flex-start;font-size:12.5px;font-weight:500;padding:4px 10px;border-radius:999px;background:rgba(255,255,255,.88);color:var(--dark)}
 .room h3{margin:6px 0 0;font-family:var(--serif);font-weight:500;font-size:28px;line-height:1.05;letter-spacing:-.01em}
 .room p{margin:0;font-size:15px;line-height:1.5}
 .room .go{margin-top:auto;padding-top:12px;font-weight:500;font-size:14.5px}
@@ -67,11 +67,11 @@
 .steps li{border-bottom:1px solid var(--hair)}
 .steps button{display:flex;gap:16px;width:100%;text-align:left;padding:18px 4px;border:0;background:none;cursor:pointer;color:var(--ink);font:inherit}
 .steps button:focus-visible{outline:2px solid var(--ink);outline-offset:2px;border-radius:8px}
-.steps i{flex:none;display:grid;place-items:center;width:30px;height:30px;border-radius:50%;font-style:normal;font-size:13px;font-weight:600;background:#eeede8;color:var(--ink2);transition:background .3s,color .3s}
+.steps i{flex:none;display:grid;place-items:center;width:30px;height:30px;border-radius:50%;font-style:normal;font-size:13px;font-weight:600;background:var(--chipbg);color:var(--ink2);transition:background .3s,color .3s}
 .steps b{display:block;font-family:var(--serif);font-weight:500;font-size:22px;line-height:1.25;letter-spacing:-.01em}
 .steps small{display:block;max-height:0;overflow:hidden;font-size:15.5px;line-height:1.55;color:var(--ink2);opacity:0;transition:max-height .45s cubic-bezier(.2,.8,.2,1),opacity .3s,padding .3s}
-.steps button:hover i{background:#e3e2dc}
-.steps .on i,.steps .on button:hover i{background:var(--teal);color:var(--ink)}
+.steps button:hover i{background:var(--hoverbg)}
+.steps .on i,.steps .on button:hover i{background:var(--teal);color:var(--dark)}
 .steps .done i{background:#d6f1ec;color:#0b6e61}
 .steps .on small{max-height:140px;opacity:1;padding-top:6px}
 
@@ -82,19 +82,19 @@
 .benefits p{margin:0;font-size:15.5px;line-height:1.55;color:var(--fg2)}
 
 /* ---------- try it ---------- */
-.try{margin-top:28px;padding:24px;border-radius:22px;background:#fff;color:var(--ink);max-width:520px}
+.try{margin-top:28px;padding:24px;border-radius:22px;background:var(--surface);color:var(--ink);max-width:520px}
 .try-h{display:flex;justify-content:space-between;align-items:center;margin-bottom:10px}
 .try-h small{font-size:14px;font-weight:500;color:var(--mute)}
 .try-h h3{margin:2px 0 0;font-size:28px;font-weight:500}
 .try .ring{position:relative;width:56px;height:56px}
 .try .ring svg{width:100%;height:100%;transform:rotate(-90deg)}
-.try .ring circle{fill:none;stroke:#ece9e2;stroke-width:4}
+.try .ring circle{fill:none;stroke:var(--chipbg);stroke-width:4}
 .try .ring .p{stroke:var(--tang);stroke-linecap:round;stroke-dasharray:113.1;stroke-dashoffset:113.1;transition:stroke-dashoffset .7s cubic-bezier(.2,.8,.2,1)}
 .try .ring span{position:absolute;inset:0;display:grid;place-items:center;font-weight:600;font-size:13px}
 .task{display:flex;align-items:center;gap:14px;padding:12px 10px;border-radius:14px;cursor:pointer;transition:background .2s}
-.task:hover{background:#f6f4ef}
+.task:hover{background:var(--hoverbg2)}
 .task input{position:absolute;opacity:0;pointer-events:none}
-.task .box{flex:none;width:24px;height:24px;border-radius:7px;background:#fff;box-shadow:inset 0 0 0 1.5px #c4c2bb;display:grid;place-items:center;transition:background .25s,box-shadow .25s,transform .3s cubic-bezier(.2,1.4,.4,1)}
+.task .box{flex:none;width:24px;height:24px;border-radius:7px;background:var(--surface);box-shadow:inset 0 0 0 1.5px var(--boxedge);display:grid;place-items:center;transition:background .25s,box-shadow .25s,transform .3s cubic-bezier(.2,1.4,.4,1)}
 .task input:checked+.box{background:var(--emerald);box-shadow:none;transform:scale(1.05)}
 .task input:checked+.box::after{content:"";width:11px;height:5px;border:2.5px solid #fff;border-top:0;border-right:0;transform:rotate(-45deg) translate(1px,-1px)}
 .task input:focus-visible+.box{outline:2px solid var(--ink);outline-offset:3px}

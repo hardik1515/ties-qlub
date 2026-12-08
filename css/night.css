@@ -1,0 +1,28 @@
+/* TIES QLUB at night. Switched on by js/theme.js, which sets data-night on <html>.
+   The page and its surfaces go dark; bright colour panels, art and coloured chips keep their day colours. */
+[data-night]{color-scheme:dark;
+  --ink:#ecebe6; --ink2:#bcbbb5; --mute:#8f8e89; --hair:rgba(255,255,255,.11);
+  --white:#0e0f13; --paper:#15161b; --cream:#1b1c22; --navy:#1c2150;
+  --surface:#18191f; --chipbg:#26272e; --hoverbg:#2d2e36; --hoverbg2:#202128; --boxedge:rgba(255,255,255,.3); --side:#111217; --navbg:rgba(14,15,19,.82);
+  --btn:#ecebe6; --btnfg:#15161a; --btnhover:#fff;
+  --hard:0 0 0 1px var(--hair);
+  --lift:0 16px 36px -16px rgba(0,0,0,.75),0 0 0 1px var(--hair)}
+
+/* islands that stay in day colours: bright panels and light chips */
+[data-night] :is(.c-tang,.c-mustard,.c-teal,.banner,.room,.detail-hero,.note,.streak,.date,.av,.pillx.o,.pillx.g,.pillx.b,
+  .day.today,.opt.ok,.opt.no,.opt span,.lesson.dn .n,.lesson.cur .n,.step.dn i,.step.cur i,.swatches){
+  --ink:#1c1d22; --ink2:#3d3e44; --mute:#5d5e64; --hair:rgba(28,29,34,.14);
+  --white:#fcfcfb; --paper:#f6f2ea; --cream:#fbf8f2;
+  --surface:#fff; --chipbg:#ecebe6; --hoverbg:#efeee9; --hoverbg2:#f6f4ef; --boxedge:#c4c2bb;
+  --btn:#22232a; --btnfg:#fff; --btnhover:#000}
+
+/* small fixes where a day tint would vanish on a dark ground */
+[data-night] .steps .done i{background:rgba(31,191,168,.18);color:#7fe0d2}
+[data-night] :is(.bar,.lesson .n,.step i,.q-prog i,.sw i){background:var(--chipbg)}
+[data-night] .week i::before{background:var(--chipbg)}
+[data-night] .week i.on::before{background:var(--tang)}
+[data-night] .week i.today::before{background:var(--gold)}
+[data-night] .foot{border-top-color:var(--hair)}
+[data-night] #sq .body{filter:drop-shadow(0 4px 8px rgba(0,0,0,.45)) drop-shadow(0 1px 1px rgba(0,0,0,.35))}
+[data-night] .sq-dust{background:radial-gradient(circle at 40% 35%,rgba(255,255,255,.35),rgba(255,255,255,.12) 60%,transparent 72%)}
+[data-night] .modal-bg{background:rgba(0,0,0,.6)}
